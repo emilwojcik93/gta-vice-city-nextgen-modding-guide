@@ -1,0 +1,55 @@
+# GTA Vice City Next Gen Edition - Modding Guide Repository
+# Only commit documentation files, exclude all game files and mods
+
+# Include only markdown files
+*.md
+!*.md
+
+# Exclude all game files and mod archives
+*.zip
+*.rar
+*.7z
+*.bin
+*.exe
+*.dll
+*.asi
+*.dat
+*.img
+*.wtd
+*.wdr
+*.otd
+*.odr
+*.oad
+*.wft
+*.wad
+*.sco
+*.ide
+*.gxt
+*.bat
+
+# Exclude all directories except .git
+*/
+!.git/
+
+# Exclude VS Code history
+.history/
+
+# Exclude temp files
+*.tmp
+*.temp
+*.log
+
+# Exclude system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Exclude backup files
+*.bak
+*.backup
+*~
+
+# Include only these specific files
+!README.md
+!.gitignore
+!LICENSE
