@@ -1,8 +1,8 @@
-# GTA Vice City Next Gen Edition - Complete Modding Guide
+# GTA Vice City Nextgen Edition - Complete Modding Guide
 
 ## Introduction
 
-This comprehensive guide provides step-by-step instructions for installing GTA Vice City Next Gen Edition (VCNG) along with a carefully curated collection of essential mods. **GTA Vice City Next Gen Edition is a fan-made total conversion mod** that transforms GTA IV into a Vice City experience, recreating the classic 1980s Miami setting with enhanced graphics, restored content, bug fixes, and quality-of-life improvements.
+This comprehensive guide provides step-by-step instructions for installing GTA Vice City Nextgen Edition (VCNG) along with a carefully curated collection of essential mods. **GTA Vice City Nextgen Edition is a fan-made total conversion mod** that transforms GTA IV into a Vice City experience, recreating the classic 1980s Miami setting with enhanced graphics, restored content, bug fixes, and quality-of-life improvements.
 
 **What VCNG is:**
 - A **community-created total conversion mod** of GTA IV
@@ -72,6 +72,9 @@ This comprehensive guide provides step-by-step instructions for installing GTA V
   - **Alternative**: Download from [GRY-Online.pl](https://www.gry-online.pl/download/grand-theft-auto-iv-openiv-v41-mod/z9b250) (offline backup source due to SSL certificate issues on the official website)
 - **7-Zip or WinRAR**: For extracting mod archives
 
+**Discord Channel Access:**
+Some mods and support require access to the [VCNE Community Discord server](https://discord.com/channels/1336292943711047710). You must be logged into Discord and have joined the server to view download links and mod topics. Discord links in this guide will not work unless you are a member of the server and logged in.
+
 **Important Notes:**
 - **Always backup your game files** before installing any mod
 - Follow the installation order exactly as presented for optimal compatibility
@@ -132,7 +135,7 @@ This mod upgrades the game to version 1.0.8.0 and replaces ENB with ZolikaPatch 
 2. Copy `_INSTALL/vc_generic.ide` to `[Game Root Directory]/pc/data/maps/vc_generic/`
 3. Use OpenIV to import files from `_INSTALL/_model/` (bribestar.odr, bribestar.otd) into `[Game Root Directory]/pc/data/maps/vc_generic/vc_generic.img`
 4. Use OpenIV to import files from `_INSTALL/_animation/` (pink_tablet.oad) into `[Game Root Directory]/pc/data/maps/vc_generic/vc_generic.img`
-5. **IMPORTANT**: Use the `bribestar.wdr` file from the **root directory of this archive** (not from `_INSTALL/`) as it contains optimized lighting shaders that provide better visual compatibility with VCNG's rendering pipeline. Copy this file to `[Game Root Directory]/pc/data/maps/vc_generic/vc_generic.img` using OpenIV
+5. **IMPORTANT**: The required `bribestar.wdr` file is not included in the original mod archive. You must download it from the comment on the mod topic in the VCNE Discord: [Download from Discord comment](https://discord.com/channels/1336292943711047710/1365403660590256179/1366742706910400513). Once downloaded, copy this file to `[Game Root Directory]/pc/data/maps/vc_generic/vc_generic.img` using OpenIV. This version contains optimized lighting shaders for better compatibility with VCNG's rendering pipeline.
 
 ### 5. Vice City Nextgen Edition - Better Classic Fonts
 **Source**: [NexusMods](https://www.nexusmods.com/gta4/mods/668)
@@ -303,10 +306,10 @@ Create a `commandline.txt` file in your **game root directory** with the followi
 
 ## Credits
 
-- **VCNE Community Discord**: For most mods and ongoing support
-- **nextgen.limited**: For the base game
-- **@xdd5110**: Community Script Changes Compatibility
-- **@rebusx**: RX Side Mission Fixes and Bribes Fix
-- **@CyanFire**: Mission Passed/Failed and Busted/Wasted fixes
-- **Zolika**: VCNG Modern package
-- **Revolution Team**: GTA Vice City Next Gen Edition
+**VCNE Community Discord**: For most mods and ongoing support
+**nextgen.limited**: For the base game
+**@xdd5110** & **teamdaka**: Community Script Changes Compatibility
+**@rebusx**: RX Side Mission Fixes and Bribes Fix
+**@CyanFire**: Mission Passed/Failed and Busted/Wasted fixes
+**Zolika**: VCNG Modern package
+**Revolution Team**: GTA Vice City Next Gen Edition
